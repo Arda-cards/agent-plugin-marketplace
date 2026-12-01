@@ -9,7 +9,7 @@ permissions:
 jobs:
   validate:
     name: Validate marketplace
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.BUILD_ON_CODEBUILD == 'true' && github.event_name != 'pull_request' && github.event_name != 'merge_group' && fromJSON(format('["codebuild-arda-gha-{0}-{1}","instance-size:medium"]', github.run_id, github.run_attempt)) || 'ubuntu-latest' }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
