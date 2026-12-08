@@ -44,6 +44,7 @@ each environment, subject to current permissions and scopes.
 | Getting started | `/arda-cards-operations:getting-started` | `$arda-cards-operations:getting-started` |
 | Catalogue maintenance | `/arda-cards-operations:catalogue-maintenance` | `$arda-cards-operations:catalogue-maintenance` |
 | Card ordering | `/arda-cards-operations:card-ordering` | `$arda-cards-operations:card-ordering` |
+| Demand and procurement | `/arda-cards-operations:demand-procurement` | `$arda-cards-operations:demand-procurement` |
 | Email operations | `/arda-cards-operations:email-operations` | `$arda-cards-operations:email-operations` |
 
 Invoke the qualified skill name or choose the discovered skill in the skill picker.
