@@ -13,7 +13,7 @@ https://github.com/Arda-cards/agent-plugin-marketplace/blob/main/plugins/make-in
 
 ## 2. What you can test
 
-Arda Beta (Public) exposes 188 declared modules in 17 flat functional groups.
+Arda Beta (Public) exposes 209 declared modules in 17 flat functional groups.
 Capabilities include item search/detail, suppliers/catalogue, Kanban cards/history,
 email configuration/jobs/diagnostics, demand/orders/order lines, inventory/settings,
 drafts/lifecycle operations, rendering/upload instructions and management reads.
@@ -28,8 +28,8 @@ This customer app always targets production:
 https://prod.alpha001.io.arda.cards
 
 The published app profile records its active browser sign-in provider in
-authBaseUrl. The pre-migration provider is:
-https://prod-alpha001.auth.us-east-1.amazoncognito.com
+authBaseUrl. The verified v0.11.0 provider is:
+https://prod-lowercase-alpha001.auth.us-east-1.amazoncognito.com
 
 There is no Environment selector or editable tenant/identity-header field. Your
 own Arda account and tenant permissions apply to every selected connection.
@@ -184,3 +184,13 @@ operation, known assertion and sanitized error/result. Keep passwords, tokens,
 private keys, raw OAuth callback URLs, identity headers and arbitrary customer
 content out of prompts, logs and feedback. A successful first read does not qualify
 all declared modules, every production tenant or every agent client's browser flow.
+
+
+## Changed order and demand workflows
+
+The published catalog includes five retired demand compatibility modules. Before
+running saved order or demand scenarios, review the current migration guide for
+replacement-field clearing, Submit/Commit, completion placements and pending-effect
+recovery. Use live module schemas; planned new modules are not proof of publication.
+
+https://github.com/Arda-cards/agent-plugin-marketplace/blob/main/plugins/make-integration-app-public/references/operations-api-migration.md
