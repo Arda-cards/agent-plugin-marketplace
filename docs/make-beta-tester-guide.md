@@ -53,11 +53,13 @@ sign-in and Arda account sign-in are separate; both must succeed for their own p
 
 ### Production sign-in pool migration
 
-Production sign-in is moving to:
+The verified v0.11.0 production provider is:
 https://prod-lowercase-alpha001.auth.us-east-1.amazoncognito.com
 
-After the coordinator confirms the updated app and published profile, create a fresh
-production connection, select it in every module and repeat the one-item read below.
+The retired provider was prod-alpha001.auth.us-east-1.amazoncognito.com. Confirm
+the installed App matches the current published profile. If retaining a connection
+from the retired provider, create a fresh production connection, select it in every
+module and repeat the one-item read below.
 Old refresh tokens and their 90-day lifetime do not transfer. First sign-in can
 migrate your account and issue a new user identity; preserve your scenario/run history.
 
