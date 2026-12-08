@@ -17,6 +17,11 @@ Read the [troubleshooting reference](../../references/troubleshooting.md) and
 Use the current tool schemas, with their actual client namespace, and
 [environment-binding guidance](../../references/environments.md).
 
+Read the [Operations API migration reference](../../references/operations-api-migration.md)
+when discovering, mapping, running or diagnosing demand, attachment, inventory,
+query/history, order replacements/lifecycle or changed card-request operations. Confirm live availability and
+schema even when the bundled historical catalog omits a newer module.
+
 1. Collect only the missing identifiers needed for investigation: selected zone,
    organization/team, intended Arda environment/connection, scenario ID and exact
    execution ID, plus expected fixture

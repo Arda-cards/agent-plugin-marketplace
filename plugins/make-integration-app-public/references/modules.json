@@ -1,8 +1,8 @@
 {
   "source": {
-    "commit": "7bd507a5326a4041845da879f9bbaff701b26afc",
-    "artifactId": "42aac9cd36a740fa2bb85e04f02bdb0ac2e3a2bf02bd3af3817951d05a6e477f",
-    "release": "v0.10.1"
+    "commit": "eb2122db5b0340c4b8e31c5f423f71c1648824c5",
+    "artifactId": "5d08ee58db12cdf999c8ae028fc34d6e9c734518314de97c2546b7be867871a9",
+    "release": "v0.11.0"
   },
   "app": "app#arda-beta-public-2d4282-myuvmd",
   "version": 1,
@@ -43,17 +43,17 @@
       "group": "v1.shop-access.email.configuration.configuration"
     },
     {
-      "name": "createItemSupply",
-      "label": "Create an Item Supply",
-      "module": "app#arda-beta-public-2d4282-myuvmd:createItemSupply",
+      "name": "createItem",
+      "label": "Create an Item",
+      "module": "app#arda-beta-public-2d4282-myuvmd:createItem",
       "kind": "action",
       "effect": "write",
       "group": "v1.reference.item.item.item"
     },
     {
-      "name": "createItem",
-      "label": "Create an Item",
-      "module": "app#arda-beta-public-2d4282-myuvmd:createItem",
+      "name": "createItemSupply",
+      "label": "Create an Item Supply",
+      "module": "app#arda-beta-public-2d4282-myuvmd:createItemSupply",
       "kind": "action",
       "effect": "write",
       "group": "v1.reference.item.item.item"
@@ -107,6 +107,14 @@
       "group": "v1.operations.demand.demand-item.demand-item"
     },
     {
+      "name": "getEmailConfiguration",
+      "label": "Get an Email Configuration",
+      "module": "app#arda-beta-public-2d4282-myuvmd:getEmailConfiguration",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.shop-access.email.configuration.configuration"
+    },
+    {
       "name": "getEmailConfigurationHistory",
       "label": "Get Email Configuration History",
       "module": "app#arda-beta-public-2d4282-myuvmd:getEmailConfigurationHistory",
@@ -123,26 +131,10 @@
       "group": "v1.shop-access.email.diagnostics.diagnostics"
     },
     {
-      "name": "getEmailConfiguration",
-      "label": "Get an Email Configuration",
-      "module": "app#arda-beta-public-2d4282-myuvmd:getEmailConfiguration",
-      "kind": "action",
-      "effect": "read",
-      "group": "v1.shop-access.email.configuration.configuration"
-    },
-    {
       "name": "getEmailDiagnosticCoverage",
       "label": "Get Email Diagnostic Coverage",
       "module": "app#arda-beta-public-2d4282-myuvmd:getEmailDiagnosticCoverage",
       "kind": "action",
-      "effect": "read",
-      "group": "v1.shop-access.email.diagnostics.diagnostics"
-    },
-    {
-      "name": "getEmailMessageEvents",
-      "label": "Get Email Message Events",
-      "module": "app#arda-beta-public-2d4282-myuvmd:getEmailMessageEvents",
-      "kind": "search",
       "effect": "read",
       "group": "v1.shop-access.email.diagnostics.diagnostics"
     },
@@ -153,6 +145,14 @@
       "kind": "action",
       "effect": "read",
       "group": "v1.shop-access.email.job.job"
+    },
+    {
+      "name": "getEmailMessageEvents",
+      "label": "Get Email Message Events",
+      "module": "app#arda-beta-public-2d4282-myuvmd:getEmailMessageEvents",
+      "kind": "search",
+      "effect": "read",
+      "group": "v1.shop-access.email.diagnostics.diagnostics"
     },
     {
       "name": "getEmailSuppressions",
@@ -395,6 +395,14 @@
       "group": "v1.reference.item.item.item"
     },
     {
+      "name": "opsGetItemItemItemIdAttachmentsAttachmentIdDownload6105e67a",
+      "label": "Get item attachment download link",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetItemItemItemIdAttachmentsAttachmentIdDownload6105e67a",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.reference.item.item.item"
+    },
+    {
       "name": "opsGetItemItemLookupPage0f184a55",
       "label": "Get Item Lookup",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsGetItemItemLookupPage0f184a55",
@@ -603,9 +611,25 @@
       "group": "v1.operations.demand.demand-item.demand-item"
     },
     {
+      "name": "opsGetOperationsDemandDemandItemEntityIdHistoryPage7c83ceec",
+      "label": "Get a Page of demand-item-history by page id",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetOperationsDemandDemandItemEntityIdHistoryPage7c83ceec",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
       "name": "opsGetOperationsDemandDemandItemFor6a0fbb9e",
       "label": "Get Demand Item For",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsGetOperationsDemandDemandItemFor6a0fbb9e",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
+      "name": "opsGetOperationsDemandDemandItemQueryPageecdb809a",
+      "label": "Get a Page of demand-item-query by page id",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetOperationsDemandDemandItemQueryPageecdb809a",
       "kind": "action",
       "effect": "read",
       "group": "v1.operations.demand.demand-item.demand-item"
@@ -635,6 +659,14 @@
       "group": "v1.procurement.order.order.order"
     },
     {
+      "name": "opsGetProcurementOrderOrderEntityIdHistoryPagedac986f3",
+      "label": "Get a Page of order-history by page id",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetProcurementOrderOrderEntityIdHistoryPagedac986f3",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.procurement.order.order.order"
+    },
+    {
       "name": "opsGetProcurementOrderOrderLineByOrderOrderIdb385480a",
       "label": "Get Order Line By Order",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsGetProcurementOrderOrderLineByOrderOrderIdb385480a",
@@ -657,6 +689,30 @@
       "kind": "action",
       "effect": "read",
       "group": "v1.procurement.order.order-line.order-line"
+    },
+    {
+      "name": "opsGetProcurementOrderOrderLineEntityIdHistoryPage39927fca",
+      "label": "Get a Page of order-line-history by page id",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetProcurementOrderOrderLineEntityIdHistoryPage39927fca",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.procurement.order.order-line.order-line"
+    },
+    {
+      "name": "opsGetProcurementOrderOrderLineQueryPage53a94620",
+      "label": "Get a Page of order-line-query by page id",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetProcurementOrderOrderLineQueryPage53a94620",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.procurement.order.order-line.order-line"
+    },
+    {
+      "name": "opsGetProcurementOrderOrderQueryPagea616b108",
+      "label": "Get a Page of order-query by page id",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetProcurementOrderOrderQueryPagea616b108",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.procurement.order.order.order"
     },
     {
       "name": "opsGetReferenceDataBusinessAffiliateLookupVendorsf340f245",
@@ -686,6 +742,14 @@
       "name": "opsGetResourcesInventoryInventoryPoolEntityIdHistor705f8bb8",
       "label": "Get a Page of inventory-pool-history by page id",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsGetResourcesInventoryInventoryPoolEntityIdHistor705f8bb8",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.resources.inventory.inventory-pool.inventory-pool"
+    },
+    {
+      "name": "opsGetResourcesInventoryInventoryPoolEntityIdLogfbc0914d",
+      "label": "Get Inventory Pool Log",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsGetResourcesInventoryInventoryPoolEntityIdLogfbc0914d",
       "kind": "action",
       "effect": "read",
       "group": "v1.resources.inventory.inventory-pool.inventory-pool"
@@ -753,6 +817,14 @@
       "kind": "action",
       "effect": "read",
       "group": "v1.reference.business-affiliate.business-affiliate.business-affiliate"
+    },
+    {
+      "name": "opsPostItemAttachmentUpload2dac70e7",
+      "label": "Request attachment upload credentials",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostItemAttachmentUpload2dac70e7",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.reference.item.item.item"
     },
     {
       "name": "opsPostItemImageUploadade71ca4",
@@ -963,8 +1035,16 @@
       "group": "v1.resources.kanban.kanban-card.kanban-card"
     },
     {
+      "name": "opsPostOperationsDemandDemandItemAddContribution33bc33c0",
+      "label": "Add a contribution, a card or an external, to an OPEN demand (Write)",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemAddContribution33bc33c0",
+      "kind": "action",
+      "effect": "write",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
       "name": "opsPostOperationsDemandDemandItemAddCycle53542485",
-      "label": "Add Cycle Demand Item Add Cycle (Write)",
+      "label": "Retired: Add Cycle Demand Item Add Cycle (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemAddCycle53542485",
       "kind": "action",
       "effect": "write",
@@ -972,7 +1052,7 @@
     },
     {
       "name": "opsPostOperationsDemandDemandItemAdjustQty084f82d5",
-      "label": "Set the advisory intent total (Write)",
+      "label": "Retired: Set the advisory intent total (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemAdjustQty084f82d5",
       "kind": "action",
       "effect": "write",
@@ -1003,8 +1083,16 @@
       "group": "v1.operations.demand.demand-item.demand-item"
     },
     {
+      "name": "opsPostOperationsDemandDemandItemCreateWithContribu312253a4",
+      "label": "Create a demand task from its first contribution, a card or an external (Write)",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemCreateWithContribu312253a4",
+      "kind": "action",
+      "effect": "write",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
       "name": "opsPostOperationsDemandDemandItemCreateWithCycle0c776f8c",
-      "label": "Create a demand task from its first cycle (C/OP call-first) (Write)",
+      "label": "Retired: Create a demand task from its first cycle (C/OP call-first) (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemCreateWithCycle0c776f8c",
       "kind": "action",
       "effect": "write",
@@ -1035,6 +1123,30 @@
       "group": "v1.operations.demand.demand-item.demand-item"
     },
     {
+      "name": "opsPostOperationsDemandDemandItemEditContributionba43f29e",
+      "label": "Edit an external contribution's quantity or reference by its id (Write)",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemEditContributionba43f29e",
+      "kind": "action",
+      "effect": "write",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
+      "name": "opsPostOperationsDemandDemandItemEntityIdHistorydb0486a7",
+      "label": "Search Demand Item History",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemEntityIdHistorydb0486a7",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
+      "name": "opsPostOperationsDemandDemandItemQuery74435f18",
+      "label": "Query demand-item-query first page",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemQuery74435f18",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
       "name": "opsPostOperationsDemandDemandItemRecordProduction43b33b7d",
       "label": "Record Production Demand Item Record Production (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemRecordProduction43b33b7d",
@@ -1051,8 +1163,24 @@
       "group": "v1.operations.demand.demand-item.demand-item"
     },
     {
+      "name": "opsPostOperationsDemandDemandItemReleaseCycle5037005c",
+      "label": "Detach a card's request from its demand item (Write)",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemReleaseCycle5037005c",
+      "kind": "action",
+      "effect": "write",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
+      "name": "opsPostOperationsDemandDemandItemRemoveContribution23d49037",
+      "label": "Remove a contribution from an OPEN demand by its id (Write)",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemRemoveContribution23d49037",
+      "kind": "action",
+      "effect": "write",
+      "group": "v1.operations.demand.demand-item.demand-item"
+    },
+    {
       "name": "opsPostOperationsDemandDemandItemRemoveCycle3bc92093",
-      "label": "Remove Cycle Demand Item Remove Cycle (Write)",
+      "label": "Retired: Remove Cycle Demand Item Remove Cycle (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemRemoveCycle3bc92093",
       "kind": "action",
       "effect": "write",
@@ -1068,7 +1196,7 @@
     },
     {
       "name": "opsPostOperationsDemandDemandItemResetQty6d8882a8",
-      "label": "Reset Qty Demand Item Reset Qty (Write)",
+      "label": "Retired: Reset Qty Demand Item Reset Qty (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostOperationsDemandDemandItemResetQty6d8882a8",
       "kind": "action",
       "effect": "write",
@@ -1131,6 +1259,14 @@
       "group": "v1.procurement.order.order.order"
     },
     {
+      "name": "opsPostProcurementOrderOrderEntityIdHistoryec7c8836",
+      "label": "Search Order History",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostProcurementOrderOrderEntityIdHistoryec7c8836",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.procurement.order.order.order"
+    },
+    {
       "name": "opsPostProcurementOrderOrderLineAddLine114ed5b6",
       "label": "Add a line to a DRAFT order (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostProcurementOrderOrderLineAddLine114ed5b6",
@@ -1168,6 +1304,22 @@
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostProcurementOrderOrderLineDetachDemand09826782",
       "kind": "action",
       "effect": "write",
+      "group": "v1.procurement.order.order-line.order-line"
+    },
+    {
+      "name": "opsPostProcurementOrderOrderLineEntityIdHistoryc1c03eaf",
+      "label": "Search Order Line History",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostProcurementOrderOrderLineEntityIdHistoryc1c03eaf",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.procurement.order.order-line.order-line"
+    },
+    {
+      "name": "opsPostProcurementOrderOrderLineQuery8e7b6e39",
+      "label": "Query order-line-query first page",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostProcurementOrderOrderLineQuery8e7b6e39",
+      "kind": "action",
+      "effect": "read",
       "group": "v1.procurement.order.order-line.order-line"
     },
     {
@@ -1209,6 +1361,14 @@
       "kind": "action",
       "effect": "write",
       "group": "v1.procurement.order.order-line.order-line"
+    },
+    {
+      "name": "opsPostProcurementOrderOrderQuery156d3298",
+      "label": "Query order-query first page",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostProcurementOrderOrderQuery156d3298",
+      "kind": "action",
+      "effect": "read",
+      "group": "v1.procurement.order.order.order"
     },
     {
       "name": "opsPostProcurementOrderOrderResetToSupplier8b47d472",
@@ -1278,6 +1438,14 @@
       "name": "opsPostResourcesInventoryInventoryPoolEntityIdMergef806f27e",
       "label": "Merge Inventory Pool Merge (Write)",
       "module": "app#arda-beta-public-2d4282-myuvmd:opsPostResourcesInventoryInventoryPoolEntityIdMergef806f27e",
+      "kind": "action",
+      "effect": "write",
+      "group": "v1.resources.inventory.inventory-pool.inventory-pool"
+    },
+    {
+      "name": "opsPostResourcesInventoryInventoryPoolEntityIdPlace720050bd",
+      "label": "Place inventory pool (Write)",
+      "module": "app#arda-beta-public-2d4282-myuvmd:opsPostResourcesInventoryInventoryPoolEntityIdPlace720050bd",
       "kind": "action",
       "effect": "write",
       "group": "v1.resources.inventory.inventory-pool.inventory-pool"
@@ -1427,14 +1595,6 @@
       "group": "v1.shop-access.email.configuration.configuration"
     },
     {
-      "name": "reverifyEmailConfiguration",
-      "label": "Re-verify an Email Configuration",
-      "module": "app#arda-beta-public-2d4282-myuvmd:reverifyEmailConfiguration",
-      "kind": "action",
-      "effect": "write",
-      "group": "v1.shop-access.email.configuration.configuration"
-    },
-    {
       "name": "restoreEmailConfiguration",
       "label": "Restore an Email Configuration",
       "module": "app#arda-beta-public-2d4282-myuvmd:restoreEmailConfiguration",
@@ -1449,6 +1609,14 @@
       "kind": "action",
       "effect": "write",
       "group": "v1.reference.business-affiliate.business-affiliate.business-affiliate"
+    },
+    {
+      "name": "reverifyEmailConfiguration",
+      "label": "Re-verify an Email Configuration",
+      "module": "app#arda-beta-public-2d4282-myuvmd:reverifyEmailConfiguration",
+      "kind": "action",
+      "effect": "write",
+      "group": "v1.shop-access.email.configuration.configuration"
     },
     {
       "name": "searchEmailConfigurations",
@@ -1507,17 +1675,17 @@
       "group": "v1.shop-access.email.configuration.configuration"
     },
     {
-      "name": "updateItemSupply",
-      "label": "Update an Item Supply",
-      "module": "app#arda-beta-public-2d4282-myuvmd:updateItemSupply",
+      "name": "updateItem",
+      "label": "Update an Item",
+      "module": "app#arda-beta-public-2d4282-myuvmd:updateItem",
       "kind": "action",
       "effect": "write",
       "group": "v1.reference.item.item.item"
     },
     {
-      "name": "updateItem",
-      "label": "Update an Item",
-      "module": "app#arda-beta-public-2d4282-myuvmd:updateItem",
+      "name": "updateItemSupply",
+      "label": "Update an Item Supply",
+      "module": "app#arda-beta-public-2d4282-myuvmd:updateItemSupply",
       "kind": "action",
       "effect": "write",
       "group": "v1.reference.item.item.item"

@@ -68,7 +68,7 @@ non-retired state. Do not make business writes or enable recurring schedules.
 See the bundled [app reference](references/app-reference.md),
 [production connections](references/environments.md), [scenario patterns](references/scenario-patterns.md)
 and [troubleshooting](references/troubleshooting.md). The [module catalog](references/modules.json)
-records 188 declared modules in 17 flat groups. Pending source is a discovery plan,
+records 209 declared modules in 17 flat groups. Pending source is a discovery plan,
 not evidence of a deployed app; after activation use live `module_spec` for every
 module's current configuration, version and effects.
 
@@ -81,3 +81,11 @@ explicit writes, full-flow effect inspection, manual beta execution, at most thr
 workers and 100 aggregate search/list results across pages. Reconcile pending or
 uncertain executions before another dispatch. The Make workflow does not implement
 retained direct-Arda proposal receipts or an exactly-once guarantee.
+
+## Operations API updates
+
+Use the bundled [Operations API migration reference](references/operations-api-migration.md)
+for contribution IDs, attachment preservation and external transfer steps,
+inventory placement, query/history pages, order replacements, Submit/Commit,
+pending-effect recovery and retired demand actions. Confirm
+current App modules through live discovery; the snapshot catalog is historical.
