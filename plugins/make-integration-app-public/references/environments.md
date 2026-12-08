@@ -33,14 +33,14 @@ business write, schedule activation or broader endpoint qualification.
 
 ## Production sign-in pool migration
 
-Production sign-in is moving from
-`prod-alpha001.auth.us-east-1.amazoncognito.com` to
-`prod-lowercase-alpha001.auth.us-east-1.amazoncognito.com`. The published profile's
-`authBaseUrl` records the active, qualified binding. A plugin update or a migration
-notice alone does not establish that the Make app has completed the cutover.
+The verified v0.11.0 production binding is
+`prod-lowercase-alpha001.auth.us-east-1.amazoncognito.com`; the retired provider was
+`prod-alpha001.auth.us-east-1.amazoncognito.com`. Confirm the installed App matches
+the published profile and its `authBaseUrl`; a plugin update alone does not prove
+that an existing connection uses the current pool.
 
-After the beta coordinator confirms the updated app is qualified, create a fresh
-production Arda connection in Make, select it in every affected module, and run
+For a connection retained from the retired provider, create a fresh production
+Arda connection in Make, select it in every affected module, and run
 Search Items then Get an Item once for a known item. The new pool issues a new user
 identity; old refresh tokens and their remaining 90-day lifetime do not transfer.
 Creating a fresh connection avoids retaining the old identity in a saved connection.

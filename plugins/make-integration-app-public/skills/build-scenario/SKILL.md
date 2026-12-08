@@ -17,6 +17,11 @@ Read the [app reference](../../references/app-reference.md) and the relevant
 live `module_spec` is the authority for current configuration and versions. Read
 [environment selection](../../references/environments.md) when choosing connections.
 
+Read the [Operations API migration reference](../../references/operations-api-migration.md)
+when discovering, mapping, running or diagnosing demand, attachment, inventory,
+query/history, order replacements/lifecycle or changed card-request operations. Confirm live availability and
+schema even when the bundled historical catalog omits a newer module.
+
 1. Resolve the user's actual Make organization/team, intended Arda environment
    and connection using the `connect` skill. Establish whether the request authorizes creating
    a new scenario, editing a named scenario, running it, or some combination.

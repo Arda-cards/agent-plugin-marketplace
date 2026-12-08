@@ -9,7 +9,7 @@ source provenance. Require published status before installing or using this app.
 The profile's identity is `app#arda-beta-public-2d4282-myuvmd`. Do not guess it from an app's label
 or replace it with another similarly named integration.
 
-The shared declaration covers 188 first-class/generic modules in 17 flat functional
+The shared declaration covers 209 first-class/generic modules in 17 flat functional
 groups. See the [module catalog](modules.json). Dotted group names are flat labels,
 not nested folders. In Make's scenario builder, click **+**, find **Arda Beta (Public)**,
 then browse its group or search by resource/module label. Keep all available choices;
