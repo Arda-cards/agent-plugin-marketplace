@@ -138,9 +138,12 @@ The generated immutable identifier formerly named `orderNumber` is now
 Review saved create/read/filter/sort mappings rather than renaming blindly.
 Old order `notes` maps to `vendorNotes`; internal annotations changed from arrays
 to nullable text. Use the current structured supplier-contact overrides and the
-complete header, adjustment and line pricing/override fields. Order-line quantity
-is zero or one unit, unlike general demand/inventory quantity maps. A free-form
-line needs its own item-name override. Changes to a line's own fields can withdraw
+complete header, adjustment and line pricing/override fields. An order-line quantity
+map permits zero or one unit-of-measure entry: `{}` or, for example, `{"ea":25}`
+(subject to backend validation of the amount). It does not restrict the amount to
+0 or 1. Multiple distinct unit keys are invalid for an order line; general
+demand/inventory quantity maps have different rules. A free-form line needs its
+own item-name override. Changes to a line's own fields can withdraw
 vendor acknowledgment. Acknowledgment/confirmation also exposes substitution text.
 
 ### Submit, commit and side effects
