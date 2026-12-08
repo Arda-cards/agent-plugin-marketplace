@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4] - 2026-12-08
+
+### Fixed
+
+- Push, schedule and release jobs run on the organization's AWS CodeBuild runners while the repository variable `BUILD_ON_CODEBUILD` is `true`; pull-request and merge-queue jobs stay on GitHub's runners. (#13)
+- Give public Make agents current published module discovery and safe order/demand migration guidance while preserving production-only connections. (#16)
+
 ## [0.3.2] - 2026-11-19
 
 ### Fixed
