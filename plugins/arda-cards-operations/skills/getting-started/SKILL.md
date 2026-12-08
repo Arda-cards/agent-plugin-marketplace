@@ -21,7 +21,7 @@ Help the user work with the selected Arda environment MCP server.
      repeat the scoped login for that same intended connection; do not log out another one.
 
    Confirm that actual browser consent includes `workflow:write`, `email:read` and `email:manage`;
-   plugin `0.3.4` requests
+   plugin `0.3.5` requests
    `workflow:write email:read email:manage offline_access`. Existing grants do not expand automatically.
    If only `query_business_affiliates` and `get_business_affiliate` appear, explain
    that an affiliate-only grant exposes exactly those two tools. Have the user update
@@ -35,8 +35,9 @@ Help the user work with the selected Arda environment MCP server.
 4. For an authorized read request, use the corresponding available read tool and
    present its result. Installation or sign-in alone is not intent to create,
    update, delete, or transition any record.
-5. Offer catalogue inspection, a card ordering plan, or email inspection when their tools
-   are available. For email, follow `email-operations`: start with the three supported reads
+5. Offer catalogue inspection, a card ordering plan, demand or purchase-order inspection, or email inspection when their tools
+   are available. For demand and purchasing, follow `demand-procurement` and use only tools
+   actually exposed by the selected connection. For email, follow `email-operations`: start with the three supported reads
    `search_email_configurations`, `get_email_configuration` and `get_email_message`.
    These require independent `email:read` or supported `email:manage` consent. Update from
    `main`, re-authorize the intended connection using the client-specific route in step 2,
