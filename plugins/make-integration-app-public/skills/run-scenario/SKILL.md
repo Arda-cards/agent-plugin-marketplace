@@ -17,6 +17,11 @@ failures and ambiguous outcomes. These procedures do not execute a scenario
 merely because this skill or plugin was installed. Follow
 [environment verification](../../references/environments.md) for every Arda connection.
 
+Read the [Operations API migration reference](../../references/operations-api-migration.md)
+when discovering, mapping, running or diagnosing demand, attachment, inventory,
+query/history, order replacements/lifecycle or changed card-request operations. Confirm live availability and
+schema even when the bundled historical catalog omits a newer module.
+
 1. Identify the exact user-selected scenario, Make team and each Arda connection
    with its intended environment. Confirm saved bindings from nonsecret configuration
    or established UI-confirmed creation context; do not trust a label alone.

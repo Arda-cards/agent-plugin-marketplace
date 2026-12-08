@@ -17,6 +17,11 @@ Use [troubleshooting](../../references/troubleshooting.md) for a failed connecti
 Resolve these paths relative to this installed skill, without assuming an Arda
 workspace checkout or a particular agent client's tool-name prefix.
 
+Read the [Operations API migration reference](../../references/operations-api-migration.md)
+when discovering, mapping, running or diagnosing demand, attachment, inventory,
+query/history, order replacements/lifecycle or changed card-request operations. Confirm live availability and
+schema even when the bundled historical catalog omits a newer module.
+
 1. Discover the Make MCP tools actually available in this session. Tool loading,
    authentication and an app's available modules are separate observations. If
    only execution tools are exposed, explain that scenario construction needs a
